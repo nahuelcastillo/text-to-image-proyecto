@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Text to Image</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f5f5f5;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background-color: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        
+        h1 {
+            text-align: center;
+            margin-bottom: 30px;
+            color: #333;
+        }
+        
+        .input-section {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 30px;
+        }
+        
+        #textInput {
+            flex: 1;
+            padding: 12px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            font-size: 16px;
+        }
+        
+        #submitBtn {
+            padding: 12px 30px;
+            background-color: #007bff;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 16px;
+            font-weight: bold;
+        }
+        
+        #submitBtn:hover {
+            background-color: #0056b3;
+        }
+        
+        .image-section {
+            text-align: center;
+            min-height: 400px;
+            border: 2px dashed #ddd;
+            border-radius: 4px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-color: #fafafa;
+        }
+        
+        #imageContainer {
+            max-width: 100%;
+            max-height: 100%;
+        }
+        
+        #imageContainer img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 4px;
+        }
+        
+        .placeholder {
+            color: #999;
+            font-size: 18px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Text to Image Generator</h1>
+        
+        <div class="input-section">
+            <input 
+                type="text" 
+                id="textInput" 
+                placeholder="Describe la imagen que deseas generar..."
+            >
+            <button id="submitBtn">Enviar</button>
+        </div>
+        
+        <div class="image-section">
+            <div id="imageContainer">
+                <p class="placeholder">La imagen generada aparecerá aquí</p>
+            </div>
+        </div>
+    </div>
+    
+    <script src="logica.js"></script>
+</body>
+</html>
