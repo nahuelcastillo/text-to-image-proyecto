@@ -3,9 +3,14 @@ export default {
 		const url = new URL(request.url);
 		const pathname = url.pathname;
 
+		// Favicon
+		if (pathname === "/favicon.ico") {
+			return new Response(null, { status: 204 });
+		}
+
 		// Ruta para generar imágenes
 		if (pathname.startsWith("/api/image")) {
-			const prompt = url.searchParams.get("prompt") || "arbol";
+			const prompt = url.searchParams.get("prompt") || "";
 
 			const inputs = {
 				prompt: prompt,
